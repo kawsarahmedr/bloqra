@@ -32,24 +32,46 @@ Once inserted, a pattern is just ordinary blocks — nothing stays linked, so ed
 | **Blog Heading** | A section heading for a list of posts |
 | **Blog Excerpts** | Posts in a stacked list with excerpts |
 | **Posts Grid** | Posts in a card grid with featured images |
-| **About Page** | A complete About page layout |
-| **Contact Page** | A complete Contact page layout |
 | **Sidebar** | Search, recent posts and categories |
 | **Comments** | The comments area used on single posts |
 | **Post navigation** | Previous and next post links |
 | **Header** / **Footer** | The template parts used site-wide |
 
-## Building an About or Contact page
+## Ready-made pages
 
-1. Go to **Pages → Add New Page** and give it a title.
-2. Open the inserter, choose the **Bloqra** pattern category and insert **About Page** or
-   **Contact Page**.
-3. Replace the placeholder copy and images, then publish.
+Bloqra includes complete page layouts for the pages most sites need:
+
+| Page | What it is |
+|---|---|
+| **Home Page** | Hero, logo strip, features, highlight, latest posts and call to action |
+| **About Page** | Story, mission, stats and values |
+| **Services Page** | A grid of services, a three-step process and a call to action |
+| **Pricing Page** | Three plans with a highlighted favourite, pricing questions and a call to action |
+| **FAQ Page** | Grouped, expandable questions and a "still have questions?" box |
+| **Team Page** | A grid of team members with photos and roles, plus a hiring banner |
+| **Portfolio Page** | Project tiles, a client quote and a call to action |
+| **Testimonials Page** | Customer stats and a grid of reviews with star ratings |
+| **Contact Page** | An enquiry form layout with email, hours and social links |
+| **Landing Page** | A one-page sales layout with its own slim brand bar and footer |
+| **Coming Soon Page** | A full-screen launch message with an email sign-up |
+| **Privacy Policy Page** | A table of contents and ready-to-edit policy sections |
+
+To use one:
+
+1. Go to **Pages → Add New Page**. WordPress shows a **Choose a pattern** window listing the
+   ready-made pages — pick one. (If you closed it, open the inserter, choose the **Bloqra**
+   category and insert the page layout from there.)
+2. Replace the placeholder copy and images, then publish.
 
 For a landing-page look with no title at the top, switch the page to the **Page (No Title)**
-template in the editor sidebar.
+template in the editor sidebar. For a page with no site header or footer at all, choose the
+**Bloqra Canvas** template — it pairs especially well with **Landing Page** and **Coming Soon
+Page**.
 
-The Contact pattern is a layout, not a working form — WordPress has no form block of its own. Add
+The Privacy Policy layout is a starting structure, not legal advice: review the wording for your
+own business before publishing.
+
+The Contact and Coming Soon patterns are layouts, not working forms — WordPress has no form block of its own. Add
 one with a form plugin such as Forming Forms - Form Builder for Block Editor, which is one click away on the **Useful Plugins**
 tab of **Appearance → Bloqra**.
 
