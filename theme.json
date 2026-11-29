@@ -311,6 +311,7 @@
 	"customTemplates": [
 		{ "name": "page-no-title", "postTypes": [ "page" ], "title": "Page (No Title)" },
 		{ "name": "single-with-sidebar", "postTypes": [ "post" ], "title": "Single Post (With Sidebar)" },
-		{ "name": "page-with-sidebar", "postTypes": [ "page" ], "title": "Page (With Sidebar)" }
+		{ "name": "page-with-sidebar", "postTypes": [ "page" ], "title": "Page (With Sidebar)" },
+		{ "name": "bloqra-canvas", "postTypes": [ "page", "post" ], "title": "Bloqra Canvas" }
 	]
 }
