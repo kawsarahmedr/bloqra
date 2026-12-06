@@ -40,8 +40,8 @@
 
 /* Sale badge. */
 .woocommerce span.onsale {
-	background-color: var(--wp--preset--color--accent);
-	color: var(--wp--preset--color--neutral-900);
+	background-color: var(--wp--preset--color--primary-600);
+	color: var(--wp--preset--color--white);
 	border-radius: var(--wp--custom--radius--pill);
 	font-weight: 600;
 	min-height: auto;
@@ -90,4 +90,330 @@
 /* Tabs. */
 .woocommerce div.product .woocommerce-tabs ul.tabs li.active {
 	border-bottom-color: var(--wp--preset--color--primary-500);
+}
+
+/* ------------------------------------------------------------------------
+ * Block-based store (WooCommerce blocks and block templates).
+ *
+ * Product collections can appear on any page, not only on store pages, so
+ * this file is loaded site-wide whenever WooCommerce is active.
+ * --------------------------------------------------------------------- */
+
+/* Product cards. */
+.wc-block-product-template .wc-block-components-product-image {
+	overflow: hidden;
+	border-radius: var(--wp--custom--radius--large);
+	background: var(--wp--preset--color--neutral-100);
+}
+
+.wc-block-product-template .wc-block-components-product-image img {
+	transition: transform 0.5s ease;
+}
+
+.wc-block-product-template .wc-block-product:hover .wc-block-components-product-image img {
+	transform: scale(1.04);
+}
+
+.wc-block-product-template .wp-block-post-title a {
+	color: var(--wp--preset--color--neutral-900);
+	text-decoration: none;
+}
+
+.wc-block-product-template .wp-block-post-title a:hover {
+	color: var(--wp--preset--color--primary-700);
+}
+
+.wc-block-components-product-price,
+.wp-block-woocommerce-product-price {
+	color: var(--wp--preset--color--neutral-900);
+	font-weight: 600;
+}
+
+.wc-block-components-product-price del,
+.wp-block-woocommerce-product-price del {
+	color: var(--wp--preset--color--neutral-400);
+	font-weight: 400;
+	margin-right: 0.4em;
+}
+
+.wc-block-components-product-price ins,
+.wp-block-woocommerce-product-price ins {
+	color: var(--wp--preset--color--primary-700);
+	text-decoration: none;
+}
+
+/* Sale badge. */
+.wc-block-components-product-sale-badge {
+	background: var(--wp--preset--color--primary-600);
+	border: 0;
+	border-radius: var(--wp--custom--radius--pill);
+	color: var(--wp--preset--color--white);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	padding: 0.3em 0.9em;
+	text-transform: uppercase;
+}
+
+.wc-block-components-product-image .wc-block-components-product-sale-badge {
+	margin: 0.75rem;
+}
+
+/* Add-to-cart buttons in grids. */
+.wc-block-components-product-button .wp-block-button__link,
+.wc-block-components-product-button__button {
+	border-radius: var(--wp--custom--radius--pill);
+	font-weight: 600;
+	padding: 0.6em 1.4em;
+	transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.wc-block-components-product-button.is-style-outline .wp-block-button__link {
+	background: transparent;
+	border: 1px solid var(--wp--preset--color--neutral-300);
+	color: var(--wp--preset--color--neutral-900);
+}
+
+.wc-block-components-product-button.is-style-outline .wp-block-button__link:hover {
+	background: var(--wp--preset--color--primary-600);
+	border-color: var(--wp--preset--color--primary-600);
+	color: var(--wp--preset--color--white);
+}
+
+.wc-block-components-product-button .added_to_cart {
+	color: var(--wp--preset--color--primary-700);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	margin-top: 0.5em;
+}
+
+/* Shop toolbar: result count and sorting. */
+.bloqra-shop-toolbar .woocommerce-result-count {
+	color: var(--wp--preset--color--neutral-600);
+	margin: 0;
+}
+
+.bloqra-shop-toolbar .woocommerce-ordering {
+	margin: 0;
+}
+
+.bloqra-shop-toolbar .woocommerce-ordering select,
+.wp-block-woocommerce-catalog-sorting select {
+	appearance: none;
+	background: var(--wp--preset--color--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%236b7280' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 0.9em center;
+	border: 1px solid var(--wp--preset--color--neutral-300);
+	border-radius: var(--wp--custom--radius--pill);
+	color: var(--wp--preset--color--neutral-800);
+	font: inherit;
+	padding: 0.45em 2.4em 0.45em 1em;
+}
+
+/* Breadcrumbs. */
+.wp-block-woocommerce-breadcrumbs,
+.woocommerce .woocommerce-breadcrumb {
+	color: var(--wp--preset--color--neutral-500);
+}
+
+.wp-block-woocommerce-breadcrumbs a {
+	color: var(--wp--preset--color--neutral-600);
+	text-decoration: none;
+}
+
+.wp-block-woocommerce-breadcrumbs a:hover {
+	color: var(--wp--preset--color--primary-700);
+}
+
+/* Single product. */
+.woocommerce-product-gallery .flex-viewport,
+.woocommerce-product-gallery__image img,
+.wp-block-woocommerce-product-image-gallery img {
+	border-radius: var(--wp--custom--radius--large);
+}
+
+.woocommerce div.product div.images .flex-control-thumbs {
+	display: flex;
+	gap: 0.75rem;
+	margin-top: 0.75rem;
+}
+
+.woocommerce div.product div.images .flex-control-thumbs li {
+	width: 88px;
+}
+
+.woocommerce div.product div.images .flex-control-thumbs li img {
+	border-radius: var(--wp--custom--radius--medium);
+	opacity: 0.6;
+}
+
+.woocommerce div.product div.images .flex-control-thumbs li img.flex-active,
+.woocommerce div.product div.images .flex-control-thumbs li img:hover {
+	opacity: 1;
+}
+
+.bloqra-product-summary .wp-block-post-terms a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.wp-block-add-to-cart-form form.cart,
+.woocommerce div.product form.cart {
+	align-items: stretch;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin: var(--wp--preset--spacing--sm) 0;
+}
+
+.wp-block-add-to-cart-form .quantity .qty,
+.woocommerce div.product form.cart .quantity .qty {
+	border: 1px solid var(--wp--preset--color--neutral-300);
+	border-radius: var(--wp--custom--radius--pill);
+	font: inherit;
+	height: 100%;
+	min-height: 3.2em;
+	text-align: center;
+	width: 5em;
+}
+
+.wp-block-add-to-cart-form form.cart .single_add_to_cart_button,
+.woocommerce div.product form.cart .single_add_to_cart_button {
+	border-radius: var(--wp--custom--radius--pill);
+	flex: 1 1 auto;
+	font-size: var(--wp--preset--font-size--medium);
+	min-height: 3.2em;
+}
+
+.woocommerce div.product .stock {
+	color: var(--wp--preset--color--primary-700);
+	font-weight: 600;
+}
+
+/* Product details tabs (block and classic). */
+.wp-block-woocommerce-product-details ul.tabs.wc-tabs {
+	border-bottom: 1px solid var(--wp--preset--color--neutral-200);
+	display: flex;
+	gap: var(--wp--preset--spacing--md);
+	padding: 0;
+}
+
+.wp-block-woocommerce-product-details ul.tabs.wc-tabs li {
+	border: 0;
+	margin: 0;
+	opacity: 1;
+	padding: 0;
+}
+
+.wp-block-woocommerce-product-details ul.tabs.wc-tabs li a {
+	border-bottom: 2px solid transparent;
+	color: var(--wp--preset--color--neutral-500);
+	display: block;
+	font-weight: 600;
+	padding: 0.75em 0;
+	text-decoration: none;
+}
+
+.wp-block-woocommerce-product-details ul.tabs.wc-tabs li.active a {
+	border-bottom-color: var(--wp--preset--color--primary-600);
+	color: var(--wp--preset--color--neutral-900);
+}
+
+/* Header: account icon and mini-cart. */
+.bloqra-header-store .wc-block-customer-account a,
+.bloqra-header-store .wc-block-mini-cart__button {
+	color: var(--wp--preset--color--neutral-900);
+	padding: 0.35em;
+}
+
+.bloqra-header-store .wc-block-mini-cart__button:hover,
+.bloqra-header-store .wc-block-customer-account a:hover {
+	color: var(--wp--preset--color--primary-700);
+}
+
+.bloqra-header-store .wc-block-mini-cart__badge {
+	background: var(--wp--preset--color--primary-600);
+	color: var(--wp--preset--color--white);
+	font-weight: 700;
+}
+
+/* Block cart, checkout and mini-cart drawer. */
+.wc-block-components-button:not(.is-link) {
+	border-radius: var(--wp--custom--radius--pill);
+	font-weight: 600;
+}
+
+.wc-block-components-button:not(.is-link):not(.outlined) {
+	background-color: var(--wp--preset--color--primary-600);
+	color: var(--wp--preset--color--white);
+}
+
+.wc-block-components-button:not(.is-link):not(.outlined):hover {
+	background-color: var(--wp--preset--color--primary-700);
+	color: var(--wp--preset--color--white);
+}
+
+.wc-block-components-text-input input,
+.wc-block-components-combobox .wc-block-components-combobox-control input,
+.wc-blocks-components-select .wc-blocks-components-select__select,
+.wc-block-components-textarea {
+	border-color: var(--wp--preset--color--neutral-300) !important;
+	border-radius: var(--wp--custom--radius--small) !important;
+}
+
+.wc-block-components-text-input.is-active input:focus,
+.wc-block-components-text-input input:focus {
+	border-color: var(--wp--preset--color--primary-600) !important;
+	box-shadow: 0 0 0 1px var(--wp--preset--color--primary-600);
+}
+
+.wc-block-components-sidebar-layout .wc-block-components-sidebar .wc-block-components-panel,
+.wc-block-components-totals-wrapper {
+	border-color: var(--wp--preset--color--neutral-200);
+}
+
+.wp-block-woocommerce-cart .wc-block-cart__totals-title,
+.wc-block-components-checkout-step__title {
+	font-weight: 700;
+}
+
+.wc-block-components-product-metadata,
+.wc-block-cart-item__prices {
+	color: var(--wp--preset--color--neutral-600);
+}
+
+.wc-block-components-notice-banner.is-success {
+	border-color: var(--wp--preset--color--primary-600);
+}
+
+/* The block gallery fills its column; classic CSS would cap it at 48%. */
+.wp-block-woocommerce-product-image-gallery .woocommerce-product-gallery,
+.woocommerce .wp-block-woocommerce-product-image-gallery div.images {
+	float: none;
+	margin-bottom: 0;
+	max-width: none;
+	width: 100%;
+}
+
+.wp-block-woocommerce-product-image-gallery span.onsale {
+	left: 1rem;
+	right: auto;
+	top: 1rem;
+}
+
+/* Description tab: readable measure, headings sized for body copy. */
+.woocommerce-Tabs-panel {
+	max-width: 760px;
+}
+
+.woocommerce-Tabs-panel h2 {
+	font-size: var(--wp--preset--font-size--x-large);
+	margin-top: var(--wp--preset--spacing--md);
+}
+
+.woocommerce-Tabs-panel > h2:first-child {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	width: 1px;
 }
