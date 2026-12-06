@@ -86,6 +86,12 @@ are released under the same license as the theme (GPLv2 or later).
 
 == Changelog ==
 
+= 1.0.7 - 2026-12-06 =
+* [New] Account and cart icons in the header when WooCommerce is active, with a slide-out mini-cart. They replace the placeholder header button on store sites.
+* [New] Block-based shop, product category, product search, single product and cart templates, designed to match the rest of the theme.
+* [Improvement] Store styling now covers WooCommerce blocks — product grids, sale badges, add-to-cart buttons, the block cart and checkout — and loads wherever a product grid appears, not only on shop pages.
+* [Fix] WooCommerce no longer adds a second account icon to the Bloqra header.
+
 = 1.0.6 - 2026-11-29 =
 * [New] Bloqra Canvas template: a blank page with no header or footer, only your block content. Choose it in the Template panel when editing a page or post to build a standalone landing page.
 * [New] Nine ready-made page layouts offered when you add a new page: Services, Pricing, FAQ, Team, Portfolio, Testimonials, Landing Page, Coming Soon and Privacy Policy.

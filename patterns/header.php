@@ -4,7 +4,7 @@
  * Slug: bloqra/header
  * Categories: header
  * Block Types: core/template-part/header
- * Description: Site header with logo, navigation and a call-to-action button.
+ * Description: Site header with logo, navigation and a call-to-action button, or account and cart icons when WooCommerce is active.
  * Inserter: true
  *
  * @package Bloqra
@@ -26,6 +26,14 @@
 		<div class="wp-block-group">
 			<!-- wp:navigation {"overlayMenu":"mobile","overlayBackgroundColor":"white","overlayTextColor":"neutral-900","layout":{"type":"flex","justifyContent":"right","flexWrap":"wrap"}} /-->
 
+			<?php if ( class_exists( 'WooCommerce' ) ) : ?>
+			<!-- wp:group {"className":"bloqra-header-store","style":{"spacing":{"blockGap":"var:preset|spacing|xs"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+			<div class="wp-block-group bloqra-header-store">
+				<!-- wp:woocommerce/customer-account {"displayStyle":"icon_only","iconStyle":"line","iconClass":"wc-block-customer-account__account-icon"} /-->
+				<!-- wp:woocommerce/mini-cart {"addToCartBehaviour":"open_drawer","hasHiddenPrice":true} /-->
+			</div>
+			<!-- /wp:group -->
+			<?php else : ?>
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button {"className":"is-style-fill"} -->
@@ -33,6 +41,7 @@
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->
+			<?php endif; ?>
 		</div>
 		<!-- /wp:group -->
 	</div>
